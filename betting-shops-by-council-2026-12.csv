@@ -1,0 +1,351 @@
+rank_per_100k,council,nation,residents_mid_2025,betting_shop_licences,betting_shops_per_100k,all_gambling_premises,all_premises_per_100k
+,City of London,England,15631,17,108.8,17,108.8
+1,Westminster,England,212367,52,24.5,86,40.5
+2,Liverpool,England,507915,121,23.8,147,28.9
+3,Glasgow City,Scotland,654330,140,21.4,177,27.1
+4,Brent,England,352201,71,20.2,88,25.0
+5,North Lanarkshire,Scotland,343930,67,19.5,83,24.1
+6,Haringey,England,266218,51,19.2,63,23.7
+7,Enfield,England,329400,63,19.1,78,23.7
+8,Middlesbrough,England,152795,29,19.0,41,26.8
+9,South Ayrshire,Scotland,112280,19,16.9,25,22.3
+10,South Lanarkshire,Scotland,334330,56,16.7,70,20.9
+11,Blackpool,England,143492,24,16.7,56,39.0
+12,Barking and Dagenham,England,238295,39,16.4,45,18.9
+13,Dundee City,Scotland,148390,24,16.2,31,20.9
+14,Harrow,England,272612,44,16.1,54,19.8
+15,Aberdeen City,Scotland,230180,37,16.1,48,20.9
+16,Great Yarmouth,England,100957,16,15.8,88,87.2
+17,West Dunbartonshire,Scotland,88340,14,15.8,21,23.8
+18,Reading,England,183762,29,15.8,38,20.7
+19,North Ayrshire,Scotland,133660,21,15.7,31,23.2
+20,Sunderland,England,287070,45,15.7,65,22.6
+21,East Ayrshire,Scotland,121350,19,15.7,23,19.0
+22,Waltham Forest,England,283713,44,15.5,53,18.7
+23,Clackmannanshire,Scotland,51610,8,15.5,8,15.5
+24,Newham,England,376542,57,15.1,66,17.5
+25,Norwich,England,145676,22,15.1,25,17.2
+26,Hounslow,England,299486,45,15.0,61,20.4
+27,Tower Hamlets,England,334240,50,15.0,59,17.7
+28,Lewisham,England,301037,45,14.9,54,17.9
+29,Sefton,England,287583,42,14.6,57,19.8
+30,Ipswich,England,139457,20,14.3,23,16.5
+31,Hackney,England,266241,38,14.3,44,16.5
+32,Havering,England,280787,40,14.2,45,16.0
+33,Hartlepool,England,99656,14,14.0,24,24.1
+34,Stockton-on-Tees,England,207158,29,14.0,35,16.9
+35,Watford,England,107658,15,13.9,19,17.6
+36,Boston,England,72092,10,13.9,18,25.0
+37,Camden,England,216658,30,13.8,41,18.9
+38,Gateshead,England,202509,28,13.8,36,17.8
+39,Southwark,England,312366,43,13.8,54,17.3
+40,North East Lincolnshire,England,160101,22,13.7,44,27.5
+41,Hammersmith and Fulham,England,190216,26,13.7,33,17.3
+42,Redcar and Cleveland,England,139541,19,13.6,30,21.5
+43,Barnet,England,408087,55,13.5,68,16.7
+44,Leicester,England,383116,51,13.3,63,16.4
+45,Falkirk,Scotland,160230,21,13.1,25,15.6
+46,Greenwich,England,301225,39,12.9,47,15.6
+47,Portsmouth,England,211475,27,12.8,55,26.0
+48,Inverclyde,Scotland,78550,10,12.7,15,19.1
+49,Oxford,England,165940,21,12.7,27,16.3
+50,Broxbourne,England,103130,13,12.6,14,13.6
+51,Nottingham,England,325765,41,12.6,59,18.1
+52,Slough,England,167450,21,12.5,26,15.5
+53,Redbridge,England,321829,40,12.4,48,14.9
+54,Manchester,England,588256,73,12.4,93,15.8
+55,Doncaster,England,323016,40,12.4,51,15.8
+56,Darlington,England,113402,14,12.3,19,16.8
+57,Gloucester,England,138565,17,12.3,23,16.6
+58,Halton,England,131912,16,12.1,28,21.2
+59,Sandwell,England,352918,42,11.9,64,18.1
+60,Bassetlaw,England,126454,15,11.9,17,13.4
+61,Newcastle upon Tyne,England,320838,38,11.8,54,16.8
+62,Blaenau Gwent,Wales,67593,8,11.8,10,14.8
+63,Nuneaton and Bedworth,England,144042,17,11.8,22,15.3
+64,Hertsmere,England,110242,13,11.8,21,19.0
+65,Kingston upon Hull,England,273257,32,11.7,57,20.9
+66,Kensington and Chelsea,England,145734,17,11.7,26,17.8
+67,West Suffolk,England,189407,22,11.6,25,13.2
+68,St. Helens,England,189890,22,11.6,27,14.2
+69,Islington,England,224551,26,11.6,30,13.4
+70,Eastbourne,England,103894,12,11.6,16,15.4
+71,Cardiff,Wales,381516,44,11.5,63,16.5
+72,Croydon,England,410085,47,11.5,58,14.1
+73,Ealing,England,387072,44,11.4,55,14.2
+74,Rochdale,England,237641,27,11.4,37,15.6
+75,"Bournemouth, Christchurch and Poole",England,405829,46,11.3,64,15.8
+76,Rushmoor,England,106185,12,11.3,21,19.8
+77,West Lothian,Scotland,187240,21,11.2,26,13.9
+78,Spelthorne,England,107188,12,11.2,15,14.0
+79,City of Edinburgh,Scotland,531370,59,11.1,76,14.3
+80,Renfrewshire,Scotland,189270,21,11.1,26,13.7
+81,Coventry,England,364766,40,11.0,53,14.5
+82,Preston,England,164498,18,10.9,24,14.6
+83,Barnsley,England,252784,27,10.7,32,12.7
+84,Welwyn Hatfield,England,121748,13,10.7,14,11.5
+85,Newport,Wales,168584,18,10.7,22,13.0
+86,Cambridge,England,149872,16,10.7,18,12.0
+87,Cumberland,England,282343,30,10.6,39,13.8
+88,South Tyneside,England,151255,16,10.6,29,19.2
+89,Birmingham,England,1176960,123,10.5,166,14.1
+90,Salford,England,297004,31,10.4,45,15.2
+91,Kingston upon Thames,England,172761,18,10.4,21,12.2
+92,Southampton,England,259230,27,10.4,48,18.5
+93,Hillingdon,England,326671,34,10.4,39,11.9
+94,Fenland,England,105930,11,10.4,15,14.2
+95,Woking,England,106197,11,10.4,13,12.2
+96,East Lothian,Scotland,116460,12,10.3,15,12.9
+97,Merthyr Tydfil,Wales,58362,6,10.3,8,13.7
+98,Flintshire,Wales,155954,16,10.3,19,12.2
+99,Southend-on-Sea,England,185214,19,10.3,34,18.4
+100,Denbighshire,Wales,98247,10,10.2,20,20.4
+101,East Dunbartonshire,Scotland,109550,11,10.0,12,11.0
+102,Bury,England,199271,20,10.0,26,13.0
+103,East Renfrewshire,Scotland,99840,10,10.0,10,10.0
+104,Windsor and Maidenhead,England,159776,16,10.0,17,10.6
+105,Rhondda Cynon Taf,Wales,241015,24,10.0,29,12.0
+106,North Lincolnshire,England,171421,17,9.9,22,12.8
+107,Gedling,England,121105,12,9.9,14,11.6
+108,Burnley,England,100946,10,9.9,14,13.9
+109,Derby,England,275344,27,9.8,37,13.4
+110,Peterborough,England,224757,22,9.8,33,14.7
+111,Stevenage,England,92081,9,9.8,12,13.0
+112,Blackburn with Darwen,England,163801,16,9.8,20,12.2
+113,Oadby and Wigston,England,61533,6,9.8,6,9.8
+114,North Tyneside,England,215401,21,9.7,33,15.3
+115,Wakefield,England,369450,36,9.7,56,15.2
+116,Luton,England,236380,23,9.7,30,12.7
+117,Worthing,England,113844,11,9.7,17,14.9
+118,Dumfries and Galloway,Scotland,145490,14,9.6,22,15.1
+119,Merton,England,218891,21,9.6,24,11.0
+120,Northumberland,England,333975,32,9.6,49,14.7
+121,Lambeth,England,314298,30,9.5,38,12.1
+122,Stockport,England,304879,29,9.5,37,12.1
+123,County Durham,England,539146,51,9.5,75,13.9
+124,Leeds,England,840550,79,9.4,99,11.8
+125,Chesterfield,England,106419,10,9.4,16,15.0
+126,Three Rivers,England,96068,9,9.4,9,9.4
+127,Worcester,England,106954,10,9.3,11,10.3
+128,Stoke-on-Trent,England,272282,25,9.2,43,15.8
+129,Bedford,England,196398,18,9.2,23,11.7
+130,Bradford,England,557758,51,9.1,70,12.6
+131,Wyre,England,120528,11,9.1,21,17.4
+132,Bolton,England,309732,28,9.0,38,12.3
+133,Pendle,England,100203,9,9.0,10,10.0
+134,Rotherham,England,279161,25,9.0,36,12.9
+135,Lancaster,England,145237,13,9.0,23,15.8
+136,Wigan,England,347089,31,8.9,39,11.2
+137,Bromley,England,336048,30,8.9,37,11.0
+138,West Lancashire,England,123564,11,8.9,12,9.7
+139,Crawley,England,124462,11,8.8,15,12.1
+140,Wandsworth,England,339859,30,8.8,40,11.8
+141,Fife,Scotland,373990,33,8.8,47,12.6
+142,Mansfield,England,113682,10,8.8,15,13.2
+143,Isle of Anglesey,Wales,68607,6,8.7,6,8.7
+144,Conwy,Wales,114421,10,8.7,24,21.0
+145,North Hertfordshire,England,137365,12,8.7,13,9.5
+146,Lincoln,England,103351,9,8.7,14,13.5
+147,Epping Forest,England,138394,12,8.7,12,8.7
+148,Westmorland and Furness,England,231307,20,8.6,30,13.0
+149,Wyre Forest,England,104179,9,8.6,17,16.3
+150,Sheffield,England,579517,50,8.6,70,12.1
+151,Dacorum,England,162316,14,8.6,16,9.9
+152,Runnymede,England,93013,8,8.6,9,9.7
+153,Torfaen,Wales,93973,8,8.5,13,13.8
+154,Stirling,Scotland,94040,8,8.5,12,12.8
+155,South Ribble,England,117554,10,8.5,10,8.5
+156,Neath Port Talbot,Wales,142028,12,8.4,17,12.0
+157,North Northamptonshire,England,379569,32,8.4,41,10.8
+158,Carmarthenshire,Wales,190037,16,8.4,20,10.5
+159,Surrey Heath,England,95094,8,8.4,8,8.4
+160,Epsom and Ewell,England,83370,7,8.4,10,12.0
+161,East Staffordshire,England,131541,11,8.4,13,9.9
+162,Trafford,England,240981,20,8.3,23,9.5
+163,Cheltenham,England,121452,10,8.2,13,10.7
+164,Bexley,England,257103,21,8.2,26,10.1
+165,Bridgend,Wales,146986,12,8.2,20,13.6
+166,Swindon,England,245286,20,8.2,24,9.8
+167,Richmond upon Thames,England,196713,16,8.1,18,9.2
+168,Cherwell,England,172178,14,8.1,19,11.0
+169,Arun,England,172326,14,8.1,27,15.7
+170,Walsall,England,295722,24,8.1,34,11.5
+171,Milton Keynes,England,308866,25,8.1,35,11.3
+172,Brighton and Hove,England,284170,23,8.1,41,14.4
+173,Hyndburn,England,86908,7,8.1,10,11.5
+174,Redditch,England,87548,7,8.0,8,9.1
+175,Exeter,England,137894,11,8.0,16,11.6
+176,Caerphilly,Wales,176078,14,8.0,20,11.4
+177,Broxtowe,England,113963,9,7.9,14,12.3
+178,Tameside,England,240822,19,7.9,27,11.2
+179,Medway,England,292697,23,7.9,44,15.0
+180,Havant,England,127362,10,7.9,17,13.3
+181,Newcastle-under-Lyme,England,128093,10,7.8,13,10.1
+182,Plymouth,England,271361,21,7.7,35,12.9
+183,Castle Point,England,90613,7,7.7,13,14.3
+184,Adur,England,64802,5,7.7,5,7.7
+185,Thurrock,England,181664,14,7.7,16,8.8
+186,Bristol,England,495260,38,7.7,53,10.7
+187,Cannock Chase,England,104299,8,7.7,13,12.5
+188,Thanet,England,143618,11,7.7,25,17.4
+189,Swansea,Wales,249429,19,7.6,31,12.4
+190,Calderdale,England,210734,16,7.6,24,11.4
+191,Wirral,England,329896,25,7.6,37,11.2
+192,Telford and Wrekin,England,199378,15,7.5,19,9.5
+193,Brentwood,England,80104,6,7.5,6,7.5
+194,Dudley,England,333941,25,7.5,37,11.1
+195,Sutton,England,213972,16,7.5,19,8.9
+196,Wolverhampton,England,281434,21,7.5,26,9.2
+197,Dover,England,121055,9,7.4,18,14.9
+198,West Northamptonshire,England,444218,33,7.4,50,11.3
+199,Vale of Glamorgan,Wales,135362,10,7.4,17,12.6
+200,Canterbury,England,162612,12,7.4,18,11.1
+201,Tamworth,England,81392,6,7.4,9,11.1
+202,Herefordshire,England,192539,14,7.3,20,10.4
+203,Gosport,England,82618,6,7.3,8,9.7
+204,Wrexham,Wales,137977,10,7.2,15,10.9
+205,Gravesham,England,111221,8,7.2,11,9.9
+206,Torbay,England,139486,10,7.2,42,30.1
+207,Oldham,England,251915,18,7.1,24,9.5
+208,Bolsover,England,84397,6,7.1,11,13.0
+209,Erewash,England,113474,8,7.1,11,9.7
+210,Elmbridge,England,142484,10,7.0,11,7.7
+211,Midlothian,Scotland,100390,7,7.0,8,8.0
+212,Warwick,England,157925,11,7.0,11,7.0
+213,South Holland,England,100758,7,6.9,10,9.9
+214,Ashfield,England,130581,9,6.9,13,10.0
+215,Argyll and Bute,Scotland,87310,6,6.9,10,11.5
+216,Charnwood,England,189718,13,6.9,19,10.0
+217,Chelmsford,England,190570,13,6.8,15,7.9
+218,New Forest,England,175930,12,6.8,14,8.0
+219,Maidstone,England,191415,13,6.8,19,9.9
+220,North Norfolk,England,103708,7,6.7,15,14.5
+221,Tewkesbury,England,103753,7,6.7,7,6.7
+222,Knowsley,England,163723,11,6.7,14,8.6
+223,East Riding of Yorkshire,England,360334,24,6.7,56,15.5
+224,Gwynedd,Wales,120295,8,6.7,17,14.1
+225,Tandridge,England,90322,6,6.6,8,8.9
+226,Braintree,England,166471,11,6.6,12,7.2
+227,Hastings,England,90855,6,6.6,19,20.9
+228,West Oxfordshire,England,121412,8,6.6,8,6.6
+229,Sevenoaks,England,123183,8,6.5,8,6.5
+230,Cheshire West and Chester,England,373951,24,6.4,31,8.3
+231,Isle of Wight,England,140777,9,6.4,20,14.2
+232,Highland,Scotland,237260,15,6.3,21,8.9
+233,Solihull,England,221449,14,6.3,21,9.5
+234,Reigate and Banstead,England,159413,10,6.3,12,7.5
+235,Eastleigh,England,143710,9,6.3,11,7.7
+236,North Yorkshire,England,639133,40,6.3,80,12.5
+237,Basildon,England,193489,12,6.2,15,7.8
+238,Staffordshire Moorlands,England,96764,6,6.2,8,8.3
+239,Basingstoke and Deane,England,194037,12,6.2,16,8.2
+240,North West Leicestershire,England,113263,7,6.2,12,10.6
+241,North Somerset,England,227160,14,6.2,26,11.4
+242,Babergh,England,97833,6,6.1,6,6.1
+243,Amber Valley,England,131894,8,6.1,10,7.6
+244,Aberdeenshire,Scotland,264640,16,6.0,17,6.4
+245,Warrington,England,215425,13,6.0,19,8.8
+246,Scottish Borders,Scotland,116800,7,6.0,10,8.6
+247,North Warwickshire,England,67688,4,5.9,8,11.8
+248,South Gloucestershire,England,308787,18,5.8,22,7.1
+249,Tunbridge Wells,England,120098,7,5.8,7,5.8
+250,Tonbridge and Malling,England,137913,8,5.8,9,6.5
+251,Fylde,England,86689,5,5.8,6,6.9
+252,Somerset,England,590972,34,5.8,66,11.2
+253,Wychavon,England,139175,8,5.7,11,7.9
+254,King's Lynn and West Norfolk,England,156943,9,5.7,30,19.1
+255,Huntingdonshire,England,191941,11,5.7,14,7.3
+256,East Hertfordshire,England,158033,9,5.7,10,6.3
+257,Pembrokeshire,Wales,125849,7,5.6,14,11.1
+258,Dartford,England,126297,7,5.5,10,7.9
+259,Rochford,England,90760,5,5.5,6,6.6
+260,Ceredigion,Wales,72696,4,5.5,7,9.6
+261,Colchester,England,201163,11,5.5,19,9.4
+262,East Lindsey,England,146756,8,5.5,89,60.6
+263,West Berkshire,England,165523,9,5.4,17,10.3
+264,Rossendale,England,73688,4,5.4,4,5.4
+265,Cheshire East,England,425459,23,5.4,33,7.8
+266,South Kesteven,England,148069,8,5.4,10,6.8
+267,Kirklees,England,445832,24,5.4,35,7.9
+268,Buckinghamshire,England,584296,31,5.3,38,6.5
+269,Bracknell Forest,England,132145,7,5.3,8,6.1
+270,York,England,209118,11,5.3,13,6.2
+271,Angus,Scotland,114610,6,5.2,9,7.9
+272,Rother,England,96150,5,5.2,10,10.4
+273,East Suffolk,England,250106,13,5.2,35,14.0
+274,Perth and Kinross,Scotland,154930,8,5.2,11,7.1
+275,Shropshire,England,333162,17,5.1,20,6.0
+276,Waverley,England,137218,7,5.1,7,5.1
+277,West Devon,England,58980,3,5.1,3,5.1
+278,Tendring,England,159060,8,5.0,33,20.7
+279,East Devon,England,159637,8,5.0,14,8.8
+280,Wiltshire,England,526392,26,4.9,31,5.9
+281,North Devon,England,101281,5,4.9,16,15.8
+282,Chorley,England,121814,6,4.9,10,8.2
+283,Ashford,England,142523,7,4.9,9,6.3
+284,Lewes,England,102648,5,4.9,5,4.9
+285,Dorset,England,391036,19,4.9,47,12.0
+286,Rugby,England,125594,6,4.8,8,6.4
+287,Wealden,England,168308,8,4.8,9,5.3
+288,Breckland,England,148095,7,4.7,13,8.8
+289,Stratford-on-Avon,England,148772,7,4.7,9,6.0
+290,Mid Devon,England,85593,4,4.7,6,7.0
+291,Newark and Sherwood,England,128684,6,4.7,8,6.2
+292,East Hampshire,England,130599,6,4.6,7,5.4
+293,Mole Valley,England,88808,4,4.5,4,4.5
+294,Ribble Valley,England,66938,3,4.5,3,4.5
+295,Bath and North East Somerset,England,200898,9,4.5,9,4.5
+296,Folkestone and Hythe,England,112163,5,4.5,18,16.0
+297,Lichfield,England,113270,5,4.4,6,5.3
+298,Swale,England,160671,7,4.4,28,17.4
+299,Central Bedfordshire,England,321605,14,4.4,24,7.5
+300,Fareham,England,115373,5,4.3,7,6.1
+301,Teignbridge,England,138607,6,4.3,21,15.2
+302,South Hams,England,93171,4,4.3,7,7.5
+303,Moray,Scotland,94730,4,4.2,6,6.3
+304,Monmouthshire,Wales,95329,4,4.2,5,5.2
+305,South Derbyshire,England,119441,5,4.2,8,6.7
+306,Derbyshire Dales,England,72028,3,4.2,6,8.3
+307,Harlow,England,98543,4,4.1,10,10.1
+308,St Albans,England,150757,6,4.0,7,4.6
+309,Hart,England,103335,4,3.9,5,4.8
+310,Cornwall,England,584782,22,3.8,64,10.9
+311,Blaby,England,108423,4,3.7,10,9.2
+312,Mid Sussex,England,163566,6,3.7,8,4.9
+313,Melton,England,54694,2,3.7,3,5.5
+314,Winchester,England,136856,5,3.7,7,5.1
+315,Forest of Dean,England,90157,3,3.3,3,3.3
+316,Horsham,England,152016,5,3.3,5,3.3
+317,Vale of White Horse,England,152217,5,3.3,5,3.3
+318,Cotswold,England,91563,3,3.3,3,3.3
+319,High Peak,England,91676,3,3.3,3,3.3
+320,North Kesteven,England,123267,4,3.2,4,3.2
+321,Wokingham,England,189024,6,3.2,6,3.2
+322,East Cambridgeshire,England,94599,3,3.2,3,3.2
+323,Rushcliffe,England,127857,4,3.1,5,3.9
+324,Uttlesford,England,96762,3,3.1,4,4.1
+325,West Lindsey,England,99716,3,3.0,4,4.0
+326,Powys,Wales,134843,4,3.0,4,3.0
+327,Test Valley,England,135698,4,2.9,7,5.2
+328,Bromsgrove,England,101973,3,2.9,7,6.9
+329,Maldon,England,70196,2,2.8,6,8.5
+330,Torridge,England,70378,2,2.8,8,11.4
+331,Harborough,England,106577,3,2.8,3,2.8
+332,Stafford,England,142903,4,2.8,11,7.7
+333,North East Derbyshire,England,107888,3,2.8,3,2.8
+334,South Staffordshire,England,114811,3,2.6,8,7.0
+335,Hinckley and Bosworth,England,118240,3,2.5,4,3.4
+336,South Oxfordshire,England,158084,4,2.5,6,3.8
+,Rutland,England,41629,1,2.4,1,2.4
+337,Chichester,England,130224,3,2.3,9,6.9
+338,South Norfolk,England,150396,3,2.0,4,2.7
+339,Guildford,England,152148,3,2.0,3,2.0
+340,Mid Suffolk,England,113047,2,1.8,2,1.8
+341,Stroud,England,126418,2,1.6,4,3.2
+342,Broadland,England,139652,2,1.4,2,1.4
+343,Malvern Hills,England,84380,1,1.2,3,3.6
+344,South Cambridgeshire,England,174641,1,0.6,2,1.1
+,Isles of Scilly,England,2299,0,0.0,0,0.0
+,Na h-Eileanan Siar,Scotland,25770,0,0.0,0,0.0
+,Orkney Islands,Scotland,21920,0,0.0,0,0.0
+,Shetland Islands,Scotland,22710,0,0.0,0,0.0
